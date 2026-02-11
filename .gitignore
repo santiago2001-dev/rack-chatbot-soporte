@@ -1,0 +1,5 @@
+/node_modules
+/dist/conversation-store
+/dist
+.env
+src/config/*.json
